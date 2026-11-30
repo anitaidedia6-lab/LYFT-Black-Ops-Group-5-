@@ -2,7 +2,7 @@
 
 ## 1. Proposed Architecture
 
-The LYFT platform is proposed to adopt a **Three-Tier Architecture** with a **Modular Monolithic Backend**. The system will consist of a frontend for user interaction, a backend responsible for application logic and request processing, and a database for storing and managing application data.
+LYFT is proposed to adopt a **Three-Tier Architecture** with a **Modular Monolithic Backend**. The system will consist of a frontend for user interaction, a backend responsible for application logic and request processing, and a database for storing and managing application data.
 
 ### 1.1 Architecture Diagram
 
